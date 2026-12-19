@@ -11,6 +11,7 @@ ENV/
 frontend/dist/
 frontend/dist-ssr/
 *.local
+.env.example
 
 # Environment variables
 .env
