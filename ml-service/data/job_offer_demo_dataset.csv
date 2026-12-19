@@ -1,0 +1,901 @@
+company_website,official_email,company_registration_verified,interview_conducted,official_offer_letter,payment_demanded,background_verification,experience_required,offered_annual_salary,typical_annual_salary,contact_details_verified,employment_contract,is_fraudulent
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1475000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Not Sure,Yes,689000.0,650000.0,Yes,Yes,0
+No,Yes,No,No,Yes,Yes,No,No,3112000.0,1200000.0,Not Sure,No,1
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1539000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,700000.0,650000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1302000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,824000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,792000.0,900000.0,Yes,Yes,0
+No,No,No,Yes,Yes,Yes,Not Sure,No,2203000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1340000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,No,1841000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1811000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,389000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1697000.0,1500000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,496000.0,400000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,No,Yes,2645000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,477000.0,400000.0,Yes,Yes,0
+No,No,No,Yes,No,Yes,No,No,1904000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1854000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,443000.0,400000.0,Yes,Yes,0
+No,No,Yes,Yes,No,Yes,No,No,1537000.0,600000.0,Not Sure,Yes,1
+No,No,No,No,No,Yes,No,No,1351000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,377000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,No,1284000.0,1500000.0,No,Yes,0
+No,No,No,Yes,Yes,No,Yes,No,1566000.0,1500000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,952000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,438000.0,400000.0,Yes,Yes,0
+No,No,Yes,No,Yes,Yes,Yes,No,3340000.0,1200000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1471000.0,1500000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,No,Yes,1607000.0,600000.0,No,No,1
+No,Yes,Yes,No,No,Yes,No,Yes,1021000.0,400000.0,No,Yes,1
+No,No,No,No,Yes,Yes,Yes,No,2471000.0,800000.0,Yes,Yes,1
+Yes,No,Not Sure,No,Yes,Yes,No,Yes,1743000.0,600000.0,Yes,No,1
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1317000.0,1500000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,No,2556000.0,800000.0,Not Sure,Yes,1
+Yes,No,Yes,No,Yes,Yes,No,No,1911000.0,600000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,431000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1035000.0,900000.0,Yes,Yes,0
+No,No,Not Sure,No,No,Yes,Yes,No,2884000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,467000.0,400000.0,Yes,Yes,0
+No,Yes,No,No,No,Yes,No,Yes,1934000.0,600000.0,Not Sure,No,1
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,1500000.0,1500000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,No,736000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,999000.0,900000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,No,1862000.0,1500000.0,Yes,Yes,0
+Yes,No,Not Sure,Yes,Yes,No,Yes,Yes,992000.0,900000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,No,1512000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1867000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,661000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,809000.0,650000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,342000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,No,854000.0,900000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,No,1566000.0,600000.0,Not Sure,No,1
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,439000.0,400000.0,Yes,Yes,0
+Yes,Yes,No,No,Yes,Yes,Not Sure,No,1540000.0,600000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,497000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,734000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,367000.0,400000.0,Yes,Yes,0
+Yes,Yes,No,No,Yes,Yes,No,Yes,1047000.0,400000.0,Not Sure,No,1
+No,Yes,Not Sure,Yes,Yes,No,No,No,1711000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,479000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,584000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1627000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,378000.0,400000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,Yes,No,3582000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,No,697000.0,650000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,2338000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1761000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,746000.0,650000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,362000.0,400000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,Not Sure,No,3082000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,485000.0,400000.0,Yes,Yes,0
+No,No,No,Yes,No,Yes,No,No,4195000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,358000.0,400000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,No,3621000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1579000.0,1500000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,No,1150000.0,600000.0,Yes,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,479000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,914000.0,900000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,No,598000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1116000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,841000.0,900000.0,Yes,Yes,0
+Yes,Yes,No,No,Yes,Yes,No,No,3141000.0,1200000.0,No,No,1
+No,Yes,Not Sure,No,No,Yes,Not Sure,No,3621000.0,1200000.0,Not Sure,Yes,1
+Yes,No,Yes,Yes,No,Yes,No,No,1901000.0,600000.0,Not Sure,No,1
+No,No,Yes,Yes,Yes,No,Yes,Yes,575000.0,650000.0,Yes,Yes,0
+Yes,No,No,No,No,Yes,No,No,1487000.0,800000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,679000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,720000.0,650000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,No,Yes,1163000.0,400000.0,Not Sure,Yes,1
+Yes,No,Not Sure,No,No,Yes,No,No,1492000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,893000.0,900000.0,Yes,Yes,0
+No,No,Not Sure,No,No,Yes,Yes,No,2584000.0,800000.0,Not Sure,No,1
+No,No,No,No,Yes,Yes,No,No,2554000.0,800000.0,Not Sure,No,1
+No,No,Yes,No,Yes,No,No,Yes,2057000.0,600000.0,Not Sure,No,1
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,491000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,371000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,708000.0,650000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,No,No,1222000.0,400000.0,No,No,1
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1754000.0,1500000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,No,576000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,347000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,977000.0,900000.0,Not Sure,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,444000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,441000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1059000.0,900000.0,Yes,Yes,0
+No,No,No,Yes,No,Yes,No,No,1299000.0,400000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,574000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1672000.0,1500000.0,Yes,Yes,0
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,474000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,767000.0,900000.0,Yes,Yes,0
+No,Yes,No,No,Yes,Yes,Yes,No,1150000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,1383000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,642000.0,650000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,Yes,Yes,1459000.0,600000.0,Not Sure,Yes,1
+Yes,No,Not Sure,Yes,No,Yes,Not Sure,No,2328000.0,1200000.0,Not Sure,No,1
+No,No,No,No,Yes,Yes,No,No,1864000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1386000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1856000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1314000.0,1500000.0,Yes,Yes,0
+No,No,No,Yes,Yes,Yes,No,No,3500000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,713000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1490000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,453000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,712000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,574000.0,650000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,Not Sure,No,1660000.0,800000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,858000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1601000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,978000.0,900000.0,No,Yes,0
+No,No,Not Sure,Yes,No,No,No,No,1603000.0,600000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,403000.0,400000.0,Not Sure,Yes,0
+No,No,Not Sure,Yes,No,Yes,No,Yes,1418000.0,600000.0,No,No,1
+No,No,Not Sure,No,Yes,Yes,No,No,3128000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1306000.0,1500000.0,Yes,Yes,0
+Yes,Yes,No,No,No,Yes,No,No,2051000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1839000.0,1500000.0,Yes,Yes,0
+Yes,No,No,No,No,Yes,No,No,2369000.0,800000.0,No,No,1
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1771000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,No,465000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,391000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,905000.0,900000.0,Yes,Yes,0
+No,No,Yes,No,No,Yes,No,No,2051000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1058000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,902000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1598000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,760000.0,650000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,No,No,2734000.0,800000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1609000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,976000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1658000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,455000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1662000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1415000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,647000.0,650000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,958000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,1859000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1352000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,851000.0,900000.0,Yes,Yes,0
+Yes,No,No,Yes,Yes,No,Yes,Yes,1786000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,No,1402000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,587000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,447000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,947000.0,900000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,Not Sure,No,1574000.0,600000.0,Not Sure,No,1
+No,No,Yes,No,Yes,Yes,No,No,4193000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,397000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,620000.0,650000.0,Yes,Yes,0
+No,No,Yes,No,No,Yes,Not Sure,No,1802000.0,800000.0,Not Sure,No,1
+Yes,Yes,Not Sure,No,No,Yes,No,No,1881000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1744000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,458000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,421000.0,400000.0,Yes,Yes,0
+No,No,Not Sure,Yes,Yes,No,Yes,Yes,446000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,No,No,Yes,No,No,894000.0,400000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,433000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,963000.0,900000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,No,No,No,2591000.0,800000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,748000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,1068000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1081000.0,900000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,Not Sure,No,1097000.0,400000.0,Not Sure,No,1
+No,No,No,Yes,No,Yes,Not Sure,No,1854000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,707000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1080000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,862000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1587000.0,1500000.0,Yes,Yes,0
+No,No,No,Yes,No,Yes,Not Sure,No,1006000.0,400000.0,Not Sure,No,1
+No,No,No,No,Yes,Yes,No,No,1196000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1387000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,341000.0,400000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,Yes,Yes,1776000.0,800000.0,Not Sure,Yes,1
+No,No,Not Sure,Yes,Yes,Yes,Yes,No,955000.0,400000.0,No,No,1
+Yes,No,No,Yes,No,Yes,Not Sure,No,1825000.0,600000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,344000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,No,Yes,No,Yes,Yes,789000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,578000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1048000.0,900000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,Not Sure,No,2727000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1001000.0,900000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,No,1441000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1789000.0,1500000.0,No,Yes,0
+No,Yes,No,No,No,Yes,No,No,2067000.0,600000.0,Not Sure,Yes,1
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1804000.0,1500000.0,Yes,Yes,0
+Yes,No,No,No,No,Yes,Not Sure,Yes,922000.0,400000.0,Not Sure,Yes,1
+No,Yes,Yes,Yes,Yes,No,Yes,No,1476000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,712000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,637000.0,650000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,No,No,1448000.0,600000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1092000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,761000.0,650000.0,Yes,Yes,0
+No,Yes,Not Sure,Yes,No,No,Not Sure,No,2197000.0,1200000.0,Not Sure,No,1
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,1433000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1090000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,664000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,486000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,815000.0,900000.0,Yes,Yes,0
+Yes,No,No,No,No,Yes,No,No,3155000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1637000.0,1500000.0,No,Yes,0
+No,No,No,No,Yes,Yes,No,No,724000.0,400000.0,Yes,Yes,1
+Yes,No,Not Sure,No,Yes,Yes,Not Sure,No,914000.0,400000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,403000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,740000.0,650000.0,Yes,Yes,0
+No,No,Yes,No,Yes,Yes,Not Sure,No,802000.0,400000.0,No,No,1
+Yes,No,Not Sure,No,No,Yes,No,Yes,1222000.0,600000.0,No,Yes,1
+No,No,No,No,No,Yes,No,No,2101000.0,800000.0,No,Yes,1
+No,No,Not Sure,No,No,Yes,No,No,2178000.0,800000.0,Not Sure,No,1
+No,No,No,No,Yes,Yes,Yes,No,1800000.0,600000.0,Not Sure,No,1
+No,Yes,Not Sure,No,Yes,Yes,No,No,1965000.0,800000.0,Not Sure,No,1
+No,No,Not Sure,No,Yes,Yes,No,No,1108000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,941000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,386000.0,400000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,617000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,966000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1455000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1112000.0,900000.0,No,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1555000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1446000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,No,668000.0,650000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,483000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,345000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,555000.0,650000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,341000.0,400000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,658000.0,650000.0,Yes,Yes,0
+No,Yes,Not Sure,No,Yes,No,No,No,2390000.0,1200000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,1100000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,407000.0,400000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,1919000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,740000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1779000.0,1500000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,2722000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,767000.0,900000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,416000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1496000.0,1500000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,No,No,1261000.0,400000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,604000.0,650000.0,Yes,Yes,0
+No,Yes,No,No,Yes,Yes,Yes,No,3870000.0,1200000.0,Not Sure,No,1
+No,No,Not Sure,No,No,Yes,Yes,No,932000.0,400000.0,Not Sure,No,1
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,666000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,496000.0,400000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,Yes,No,1695000.0,600000.0,No,Yes,1
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1320000.0,1500000.0,Yes,Yes,0
+Yes,Yes,No,No,Yes,Yes,Not Sure,No,1663000.0,800000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,555000.0,650000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,439000.0,400000.0,No,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,348000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1519000.0,1500000.0,Not Sure,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,602000.0,650000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1739000.0,1500000.0,Yes,Yes,0
+No,No,Not Sure,No,No,Yes,Not Sure,No,4049000.0,1200000.0,No,No,1
+No,No,Not Sure,Yes,Yes,Yes,No,No,1999000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1107000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,781000.0,650000.0,Not Sure,Yes,0
+No,No,No,No,Yes,Yes,No,No,3051000.0,1200000.0,No,No,1
+Yes,Yes,No,Yes,Yes,No,No,Yes,1769000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,790000.0,900000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,767000.0,650000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,407000.0,400000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,Not Sure,No,1826000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1816000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,558000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,1038000.0,900000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1054000.0,900000.0,Yes,Yes,0
+No,No,Yes,Yes,Yes,Yes,No,Yes,1197000.0,400000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1047000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,495000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1082000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,971000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,913000.0,900000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,639000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,709000.0,650000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,582000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,458000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,355000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,448000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1030000.0,900000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,No,No,870000.0,400000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,486000.0,400000.0,Yes,Yes,0
+No,No,Yes,No,No,Yes,No,No,3494000.0,1200000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,743000.0,650000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,No,466000.0,400000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,959000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1775000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,388000.0,400000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,Yes,3214000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,950000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,1654000.0,1500000.0,Yes,Yes,0
+Yes,No,Not Sure,Yes,No,Yes,No,No,2580000.0,800000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,920000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1810000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,622000.0,650000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,No,Yes,1696000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1835000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,343000.0,400000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,Not Sure,No,1036000.0,400000.0,Not Sure,Yes,1
+Yes,No,No,No,Yes,Yes,Yes,No,1266000.0,400000.0,Not Sure,Yes,1
+No,No,No,No,Yes,Yes,Yes,No,1393000.0,400000.0,No,No,1
+No,Yes,Not Sure,No,No,Yes,No,Yes,2404000.0,800000.0,Yes,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1531000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,826000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,427000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,663000.0,650000.0,No,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1534000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,609000.0,650000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,No,No,2603000.0,1200000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,783000.0,650000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,1771000.0,1500000.0,No,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,361000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,791000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,974000.0,900000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,649000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,566000.0,650000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1116000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,474000.0,400000.0,Yes,Yes,0
+No,No,Not Sure,No,No,No,No,No,1979000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,574000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,468000.0,400000.0,Yes,Yes,0
+Yes,No,Not Sure,No,No,No,Not Sure,Yes,2297000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1308000.0,1500000.0,Not Sure,Yes,0
+No,No,Not Sure,No,Yes,Yes,No,No,2771000.0,1200000.0,No,Yes,1
+No,No,Yes,No,No,Yes,No,No,1809000.0,800000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1439000.0,1500000.0,Yes,Yes,0
+No,No,Not Sure,Yes,Yes,Yes,Not Sure,No,2789000.0,800000.0,Not Sure,Yes,1
+Yes,No,Not Sure,No,Yes,Yes,No,No,3146000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,471000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,816000.0,900000.0,Yes,Yes,0
+Yes,No,No,No,Yes,No,Not Sure,No,1254000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,844000.0,900000.0,Yes,Yes,0
+Yes,Yes,Not Sure,No,No,Yes,No,No,1711000.0,800000.0,No,Yes,1
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1731000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,No,448000.0,400000.0,Yes,Yes,0
+No,No,Not Sure,No,No,Yes,No,No,1018000.0,400000.0,Not Sure,Yes,1
+No,No,Yes,No,Yes,Yes,No,Yes,1135000.0,400000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,570000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,780000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,625000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,816000.0,900000.0,Yes,Yes,0
+Yes,No,Yes,No,Yes,No,Not Sure,Yes,569000.0,650000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,No,No,1740000.0,600000.0,No,Yes,1
+Yes,No,Not Sure,No,No,Yes,Not Sure,No,1993000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,598000.0,650000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,No,1908000.0,800000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,353000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,979000.0,900000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,Not Sure,No,1889000.0,600000.0,Yes,No,1
+Yes,Yes,Yes,No,Yes,No,No,Yes,1446000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,397000.0,400000.0,No,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1835000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1647000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,793000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,411000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1300000.0,1500000.0,Yes,Yes,0
+No,No,No,No,No,No,No,No,3108000.0,1200000.0,No,No,1
+Yes,No,Yes,No,Yes,Yes,Not Sure,No,1631000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1404000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1678000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,No,Yes,No,Yes,Yes,930000.0,900000.0,Yes,Yes,0
+Yes,Yes,No,Yes,Yes,No,Yes,No,366000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,594000.0,650000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,No,Yes,1132000.0,600000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1493000.0,1500000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,No,Yes,1286000.0,400000.0,Not Sure,Yes,1
+No,No,Yes,No,Yes,Yes,Yes,No,1756000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,820000.0,900000.0,Yes,Yes,0
+No,No,Not Sure,Yes,Yes,Yes,No,Yes,2076000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1770000.0,1500000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,No,No,No,1670000.0,800000.0,No,No,1
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1614000.0,1500000.0,Yes,Yes,0
+No,No,Not Sure,No,No,Yes,Not Sure,Yes,1055000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1070000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,343000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,476000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1759000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,566000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1793000.0,1500000.0,Yes,Yes,0
+No,Yes,Yes,No,Yes,No,Yes,Yes,449000.0,400000.0,Not Sure,Yes,0
+Yes,No,No,No,No,Yes,Yes,No,4002000.0,1200000.0,Not Sure,Yes,1
+No,No,No,No,Yes,Yes,No,No,1201000.0,600000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,428000.0,400000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1381000.0,1500000.0,Not Sure,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,880000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1695000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1570000.0,1500000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,Not Sure,No,2375000.0,1200000.0,No,No,1
+No,No,Yes,No,No,Yes,No,No,1384000.0,400000.0,No,Yes,1
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1093000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,448000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,394000.0,400000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,Not Sure,No,1706000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,436000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,608000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1820000.0,1500000.0,Yes,Yes,0
+Yes,No,No,No,Yes,No,Not Sure,No,2570000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,599000.0,650000.0,Yes,Yes,0
+No,No,No,No,No,Yes,Not Sure,No,1905000.0,800000.0,Not Sure,Yes,1
+No,No,No,Yes,Yes,Yes,No,No,1301000.0,600000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,674000.0,650000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,Yes,No,1131000.0,400000.0,Not Sure,No,1
+No,Yes,No,No,Yes,Yes,No,Yes,2603000.0,800000.0,Not Sure,No,1
+Yes,No,Yes,Yes,Yes,Yes,Not Sure,No,2059000.0,600000.0,Yes,Yes,1
+Yes,No,No,Yes,No,Yes,No,Yes,4167000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,965000.0,900000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,Yes,1122000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,695000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,803000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1527000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1680000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,No,Yes,No,Yes,Yes,781000.0,650000.0,No,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,891000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1046000.0,900000.0,Yes,Yes,0
+No,No,Not Sure,No,No,Yes,No,No,761000.0,400000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,828000.0,900000.0,Yes,Yes,0
+No,No,No,No,No,Yes,Yes,No,2240000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1423000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,738000.0,650000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,1323000.0,400000.0,No,No,1
+Yes,No,Not Sure,Yes,Yes,No,Yes,No,1467000.0,1500000.0,Yes,Yes,0
+Yes,No,Yes,No,Yes,Yes,Not Sure,Yes,1865000.0,800000.0,No,Yes,1
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,638000.0,650000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,878000.0,400000.0,No,Yes,1
+No,No,No,No,No,Yes,No,No,1475000.0,800000.0,Not Sure,No,1
+No,Yes,No,No,Yes,No,Not Sure,No,2459000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,829000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,776000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1110000.0,900000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,No,No,3851000.0,1200000.0,Not Sure,No,1
+No,No,Not Sure,No,No,Yes,No,No,1413000.0,600000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,362000.0,400000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,345000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,1528000.0,1500000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,1398000.0,600000.0,Not Sure,Yes,1
+No,No,No,No,Yes,Yes,No,No,1251000.0,600000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1702000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1756000.0,1500000.0,Yes,Yes,0
+Yes,Yes,No,Yes,Yes,No,Yes,No,562000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,453000.0,400000.0,Yes,Yes,0
+No,No,Not Sure,No,No,Yes,No,No,3257000.0,1200000.0,No,No,1
+Yes,No,No,No,No,Yes,No,No,1141000.0,600000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1039000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,556000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1081000.0,900000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,745000.0,650000.0,Yes,Yes,0
+No,Yes,No,No,Yes,Yes,Not Sure,No,1829000.0,600000.0,Not Sure,No,1
+No,No,Not Sure,No,No,Yes,No,No,1701000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1831000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,996000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1585000.0,1500000.0,Yes,Yes,0
+No,Yes,No,No,No,Yes,Yes,No,2460000.0,1200000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,1624000.0,1500000.0,Yes,Yes,0
+No,No,Yes,No,No,Yes,No,No,1855000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,796000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,1732000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,694000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,718000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1594000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1349000.0,1500000.0,Yes,Yes,0
+Yes,No,No,No,No,Yes,No,No,2110000.0,800000.0,Not Sure,No,1
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1764000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1010000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1468000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Not Sure,Yes,691000.0,650000.0,Yes,Yes,0
+No,No,No,Yes,Yes,Yes,Not Sure,No,1822000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,814000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,698000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1786000.0,1500000.0,Yes,Yes,0
+No,Yes,No,No,Yes,Yes,No,No,1012000.0,400000.0,Yes,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1050000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,346000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1871000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,750000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,391000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,No,1323000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,371000.0,400000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,Yes,1564000.0,600000.0,No,No,1
+No,No,No,No,Yes,Yes,No,No,3871000.0,1200000.0,Not Sure,No,1
+No,No,Yes,No,Yes,Yes,No,Yes,2034000.0,600000.0,Not Sure,No,1
+Yes,No,Yes,Yes,Yes,No,Yes,No,1874000.0,1500000.0,Yes,Yes,0
+No,No,No,No,No,No,Yes,No,1953000.0,800000.0,Not Sure,No,1
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,361000.0,400000.0,Yes,Yes,0
+No,No,No,No,No,Yes,Not Sure,No,1982000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1052000.0,900000.0,Yes,Yes,0
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,478000.0,400000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,No,Yes,358000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,387000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,768000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,737000.0,650000.0,Not Sure,Yes,0
+Yes,No,No,No,Yes,Yes,Not Sure,Yes,2004000.0,800000.0,Not Sure,No,1
+No,Yes,No,No,No,No,No,No,1328000.0,400000.0,No,No,1
+No,Yes,Yes,Yes,Yes,No,Not Sure,Yes,637000.0,650000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,422000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1051000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,669000.0,650000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,586000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,649000.0,650000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,3599000.0,1200000.0,No,No,1
+Yes,No,No,No,No,Yes,Not Sure,No,1107000.0,400000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,981000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,863000.0,900000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,No,No,3209000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,569000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,729000.0,650000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,3596000.0,1200000.0,No,No,1
+No,No,Yes,Yes,Yes,No,Yes,Yes,861000.0,900000.0,Yes,Yes,0
+No,Yes,No,No,Yes,Yes,Not Sure,No,1416000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,357000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,703000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,360000.0,400000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,3726000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,479000.0,400000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,No,No,1038000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,786000.0,650000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,No,719000.0,650000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,405000.0,400000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,Not Sure,No,2241000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,1514000.0,1500000.0,Not Sure,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,862000.0,900000.0,Yes,Yes,0
+No,Yes,No,No,No,Yes,No,Yes,1832000.0,600000.0,No,No,1
+No,No,No,No,Yes,Yes,No,Yes,2259000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,657000.0,650000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,435000.0,400000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,Yes,1392000.0,600000.0,Not Sure,No,1
+No,No,No,No,Yes,Yes,Yes,No,1137000.0,600000.0,Not Sure,No,1
+No,No,Not Sure,Yes,Yes,Yes,Not Sure,Yes,1714000.0,600000.0,Yes,No,1
+No,No,No,No,No,Yes,Not Sure,No,1686000.0,600000.0,Not Sure,No,1
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,930000.0,900000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,491000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,357000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1668000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,816000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1052000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,356000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,441000.0,400000.0,Yes,Yes,0
+No,Yes,No,No,Yes,Yes,No,No,2621000.0,800000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,494000.0,400000.0,No,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,608000.0,650000.0,Yes,Yes,0
+Yes,Yes,No,No,Yes,Yes,Not Sure,Yes,1823000.0,800000.0,Yes,Yes,1
+No,No,No,No,Yes,Yes,Not Sure,Yes,1232000.0,400000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,482000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,927000.0,900000.0,Yes,Yes,0
+No,No,Not Sure,No,No,Yes,No,Yes,1452000.0,800000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1119000.0,900000.0,Yes,Yes,0
+No,No,Yes,No,Yes,Yes,Yes,No,1052000.0,400000.0,No,No,1
+No,Yes,Yes,Yes,Yes,No,Not Sure,No,553000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,691000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,783000.0,900000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,No,868000.0,900000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,No,1182000.0,600000.0,No,Yes,1
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,913000.0,900000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,Not Sure,Yes,2324000.0,800000.0,Not Sure,Yes,1
+No,No,No,Yes,Yes,Yes,No,No,3147000.0,1200000.0,Not Sure,No,1
+No,No,Not Sure,No,No,Yes,No,No,2212000.0,800000.0,No,No,1
+No,No,No,No,Yes,Yes,Yes,Yes,1279000.0,400000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,471000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,856000.0,900000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,1764000.0,1500000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,No,Yes,1716000.0,600000.0,No,No,1
+No,No,Not Sure,No,Yes,Yes,No,Yes,3081000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,403000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,456000.0,400000.0,No,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1376000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,638000.0,650000.0,Yes,Yes,0
+No,No,Not Sure,Yes,No,Yes,No,No,2207000.0,800000.0,No,No,1
+No,No,Not Sure,No,No,Yes,Not Sure,Yes,1073000.0,400000.0,No,Yes,1
+No,No,No,Yes,Yes,No,No,No,2701000.0,1200000.0,Not Sure,Yes,1
+Yes,No,Not Sure,No,Yes,Yes,No,No,856000.0,400000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1492000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1007000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,365000.0,400000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,Yes,1820000.0,800000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1345000.0,1500000.0,Not Sure,Yes,0
+No,No,No,Yes,Yes,Yes,No,No,1443000.0,800000.0,Not Sure,Yes,1
+Yes,No,Yes,Yes,Yes,No,No,Yes,576000.0,650000.0,Not Sure,Yes,0
+No,No,Yes,No,Yes,Yes,No,No,902000.0,400000.0,No,No,1
+No,No,No,No,Yes,Yes,No,No,1876000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,906000.0,900000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,Yes,Yes,1035000.0,400000.0,No,No,1
+No,No,No,No,No,Yes,No,No,1699000.0,800000.0,No,No,1
+No,No,Not Sure,No,No,Yes,No,No,3492000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1360000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,782000.0,650000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,No,No,1458000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,432000.0,400000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,Not Sure,No,3938000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,386000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,383000.0,400000.0,Not Sure,Yes,0
+Yes,Yes,Not Sure,No,Yes,No,Not Sure,No,1528000.0,800000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1644000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,709000.0,650000.0,Yes,Yes,0
+Yes,No,No,No,No,Yes,No,Yes,1215000.0,400000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,605000.0,650000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,No,805000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1537000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,1320000.0,1500000.0,Yes,Yes,0
+Yes,No,No,Yes,Yes,No,Yes,Yes,1294000.0,1500000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,No,345000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,799000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,669000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,939000.0,900000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,No,No,1323000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1281000.0,1500000.0,Yes,Yes,0
+Yes,Yes,No,Yes,Yes,No,Yes,No,1293000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,467000.0,400000.0,Yes,Yes,0
+No,Yes,Not Sure,No,No,Yes,Not Sure,No,870000.0,400000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,681000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1430000.0,1500000.0,Yes,Yes,0
+No,Yes,No,No,Yes,Yes,No,No,2887000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,1770000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,659000.0,650000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,Not Sure,No,1110000.0,600000.0,Not Sure,No,1
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1597000.0,1500000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1629000.0,1500000.0,Yes,Yes,0
+No,No,Not Sure,No,No,No,No,Yes,3294000.0,1200000.0,Not Sure,No,1
+No,No,No,No,No,Yes,Yes,No,1311000.0,600000.0,Not Sure,No,1
+No,No,Not Sure,No,No,Yes,No,No,841000.0,400000.0,No,No,1
+No,Yes,No,No,Yes,Yes,Not Sure,No,2309000.0,1200000.0,Not Sure,No,1
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,1655000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,657000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,745000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,774000.0,650000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,No,Yes,1171000.0,600000.0,No,Yes,1
+No,Yes,Not Sure,No,Yes,Yes,No,Yes,1303000.0,400000.0,No,Yes,1
+No,No,Not Sure,No,Yes,Yes,No,Yes,1196000.0,600000.0,No,No,1
+No,Yes,Yes,No,Yes,No,Yes,Yes,687000.0,650000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,914000.0,400000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,709000.0,650000.0,Yes,Yes,0
+Yes,No,No,Yes,Yes,Yes,No,No,3944000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,381000.0,400000.0,Not Sure,Yes,0
+Yes,Yes,No,No,Yes,Yes,Not Sure,No,1010000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,796000.0,650000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1403000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,803000.0,900000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,Not Sure,No,1127000.0,400000.0,Yes,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1652000.0,1500000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,Yes,1062000.0,400000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,342000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,931000.0,900000.0,No,Yes,0
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,678000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,417000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1334000.0,1500000.0,Yes,Yes,0
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,452000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,401000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,612000.0,650000.0,Yes,Yes,0
+No,No,No,Yes,No,Yes,No,No,1950000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,934000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,587000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,1369000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1019000.0,900000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,Not Sure,Yes,1292000.0,600000.0,No,No,1
+Yes,No,Not Sure,No,Yes,Yes,Not Sure,No,931000.0,400000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1626000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,421000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,424000.0,400000.0,No,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,No,1284000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,896000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,341000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,575000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,624000.0,650000.0,Not Sure,Yes,0
+No,No,Yes,Yes,Yes,No,Yes,Yes,782000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,342000.0,400000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,Yes,No,2044000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,464000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,439000.0,400000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,1152000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1084000.0,900000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,497000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1611000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,743000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1752000.0,1500000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,Not Sure,No,1382000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,411000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1743000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1787000.0,1500000.0,No,Yes,0
+No,No,No,Yes,Yes,Yes,No,No,1913000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,1660000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,580000.0,650000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1322000.0,1500000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1653000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,495000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1796000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1619000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1111000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,453000.0,400000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,455000.0,400000.0,Yes,Yes,0
+Yes,No,No,No,No,Yes,Not Sure,No,3998000.0,1200000.0,Not Sure,No,1
+No,Yes,Yes,No,Yes,Yes,Yes,No,3747000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1761000.0,1500000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,No,No,1595000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,940000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,364000.0,400000.0,Yes,Yes,0
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,607000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,748000.0,650000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,622000.0,650000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,711000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,346000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,567000.0,650000.0,Yes,Yes,0
+No,No,Not Sure,No,No,Yes,Not Sure,No,949000.0,400000.0,No,No,1
+Yes,No,No,No,Yes,Yes,No,Yes,1310000.0,600000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,766000.0,650000.0,Yes,Yes,0
+No,Yes,No,No,Yes,Yes,No,No,906000.0,400000.0,Not Sure,No,1
+No,No,No,No,Yes,Yes,No,No,988000.0,400000.0,No,Yes,1
+No,Yes,Yes,Yes,Yes,No,Yes,No,803000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1761000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,743000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1095000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,767000.0,650000.0,Yes,Yes,0
+Yes,Yes,No,No,Yes,No,No,No,1282000.0,1500000.0,Not Sure,Yes,0
+No,No,No,No,Yes,Yes,No,No,1902000.0,600000.0,Not Sure,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,923000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,582000.0,650000.0,Yes,Yes,0
+No,No,Not Sure,No,No,Yes,No,No,1539000.0,600000.0,No,No,1
+Yes,No,No,No,Yes,Yes,Yes,Yes,1661000.0,600000.0,Not Sure,No,1
+Yes,No,No,No,No,Yes,No,No,1363000.0,600000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,795000.0,650000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,No,No,1864000.0,800000.0,No,No,1
+No,No,No,No,No,Yes,No,No,3611000.0,1200000.0,Yes,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,345000.0,400000.0,Yes,Yes,0
+No,Yes,Not Sure,No,No,Yes,Not Sure,No,1681000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,765000.0,900000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,4179000.0,1200000.0,No,No,1
+Yes,No,No,No,No,Yes,No,No,1347000.0,600000.0,Not Sure,No,1
+No,Yes,No,No,No,Yes,No,No,1161000.0,400000.0,No,No,1
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,423000.0,400000.0,Yes,Yes,0
+No,Yes,Not Sure,No,Yes,No,Yes,No,1799000.0,800000.0,Not Sure,No,1
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,809000.0,900000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,406000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,893000.0,900000.0,Yes,Yes,0
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,405000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,778000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1094000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1357000.0,1500000.0,Yes,Yes,0
+Yes,Yes,No,No,No,Yes,No,No,2256000.0,800000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,567000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1618000.0,1500000.0,Yes,Yes,0
+Yes,No,No,No,No,Yes,No,No,870000.0,400000.0,No,No,1
+No,Yes,Not Sure,No,Yes,Yes,No,No,1182000.0,400000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,1104000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1297000.0,1500000.0,Yes,Yes,0
+No,No,Not Sure,Yes,Yes,Yes,No,Yes,2447000.0,1200000.0,Not Sure,No,1
+Yes,No,Yes,Yes,Yes,No,Yes,No,1094000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,1294000.0,1500000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,No,No,Yes,999000.0,400000.0,Yes,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,413000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1431000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,No,Yes,No,Yes,Yes,1729000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,873000.0,900000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,Not Sure,No,2624000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1057000.0,900000.0,Yes,Yes,0
+No,No,Not Sure,Yes,No,Yes,No,No,2443000.0,1200000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1791000.0,1500000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,No,1617000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1100000.0,900000.0,Not Sure,Yes,0
+Yes,Yes,No,Yes,Yes,No,Yes,Yes,566000.0,650000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Not Sure,Yes,460000.0,400000.0,Yes,Yes,0
+No,No,No,No,No,No,No,Yes,1866000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,467000.0,400000.0,Not Sure,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,No,1415000.0,1500000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,No,658000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,881000.0,900000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1351000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1012000.0,900000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,No,758000.0,400000.0,Not Sure,Yes,1
+Yes,No,Not Sure,No,Yes,Yes,No,Yes,1483000.0,600000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1100000.0,900000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,No,No,1039000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,762000.0,650000.0,Yes,Yes,0
+No,No,No,No,No,Yes,Yes,No,2524000.0,800000.0,No,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1713000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,555000.0,650000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,936000.0,900000.0,No,Yes,0
+No,No,No,No,No,Yes,Not Sure,No,1120000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,1057000.0,900000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,Yes,No,3877000.0,1200000.0,Not Sure,No,1
+No,No,No,No,Yes,Yes,No,Yes,2471000.0,800000.0,Not Sure,No,1
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,776000.0,650000.0,Yes,Yes,0
+No,No,No,Yes,No,Yes,Not Sure,No,1591000.0,800000.0,No,No,1
+No,No,No,No,Yes,Yes,No,Yes,842000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,418000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,1415000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1689000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,367000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,1041000.0,900000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,420000.0,400000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,689000.0,650000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,364000.0,400000.0,Yes,Yes,0
+Yes,Yes,No,No,Yes,No,No,Yes,2409000.0,800000.0,Yes,Yes,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,839000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1088000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,494000.0,400000.0,No,Yes,0
+No,No,No,No,Yes,Yes,Yes,No,1137000.0,600000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1832000.0,1500000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1814000.0,1500000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,876000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,481000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,412000.0,400000.0,Yes,Yes,0
+No,No,Yes,No,No,Yes,No,No,985000.0,400000.0,No,No,1
+Yes,No,Not Sure,No,No,Yes,No,No,2972000.0,1200000.0,No,No,1
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,Yes,811000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,1566000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,625000.0,650000.0,Not Sure,Yes,0
+No,No,No,No,Yes,Yes,No,Yes,1040000.0,400000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,1099000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,405000.0,400000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,No,3708000.0,1200000.0,No,No,1
+No,No,Not Sure,No,No,Yes,No,No,3561000.0,1200000.0,Not Sure,Yes,1
+No,No,Not Sure,No,Yes,Yes,No,No,1004000.0,400000.0,No,No,1
+Yes,No,Yes,Yes,Yes,No,Yes,No,612000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,No,Yes,555000.0,650000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,588000.0,650000.0,Yes,Yes,0
+Yes,No,No,No,Yes,Yes,Yes,No,2639000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,556000.0,650000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Not Sure,No,1746000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,725000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,452000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1033000.0,900000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1371000.0,1500000.0,Yes,Yes,0
+No,Yes,No,No,Yes,No,Not Sure,No,2673000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1427000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,965000.0,900000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,1467000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1310000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,942000.0,900000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,No,2590000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1856000.0,1500000.0,Yes,Yes,0
+No,No,No,No,Yes,Yes,No,Yes,2042000.0,600000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1351000.0,1500000.0,Yes,Yes,0
+No,Yes,Yes,Yes,Yes,No,Yes,Yes,1564000.0,1500000.0,Yes,Yes,0
+Yes,No,No,No,No,Yes,No,Yes,1929000.0,600000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,799000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,554000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1359000.0,1500000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,No,956000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,1325000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1576000.0,1500000.0,Yes,Yes,0
+No,No,No,Yes,Yes,Yes,No,No,1736000.0,600000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,842000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,392000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,464000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,409000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,985000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1561000.0,1500000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Not Sure,Yes,450000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,353000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,No,Yes,Not Sure,No,2367000.0,1200000.0,Not Sure,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,413000.0,400000.0,Yes,Yes,0
+No,No,No,Yes,Yes,No,No,No,2106000.0,800000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,477000.0,400000.0,Yes,Yes,0
+Yes,No,Not Sure,No,Yes,Yes,No,No,1353000.0,400000.0,No,No,1
+No,Yes,Not Sure,No,No,Yes,Yes,No,950000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1296000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,702000.0,650000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,382000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1075000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1838000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1564000.0,1500000.0,Yes,Yes,0
+Yes,No,Yes,Yes,Yes,No,Yes,Yes,350000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,983000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,No,426000.0,400000.0,Yes,Yes,0
+Yes,No,Yes,No,No,Yes,No,No,3309000.0,1200000.0,Yes,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,497000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1682000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,793000.0,650000.0,Yes,Yes,0
+No,No,Yes,No,Yes,Yes,No,No,1210000.0,600000.0,Yes,No,1
+Yes,Yes,Not Sure,Yes,Yes,No,No,Yes,359000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1013000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,426000.0,400000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1044000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,493000.0,400000.0,Yes,Yes,0
+No,No,No,Yes,No,No,No,No,2323000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1752000.0,1500000.0,Not Sure,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1334000.0,1500000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,404000.0,400000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,Yes,No,1664000.0,1500000.0,Yes,Yes,0
+No,No,No,No,No,Yes,No,No,2855000.0,1200000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,1008000.0,900000.0,Yes,Yes,0
+Yes,Yes,Not Sure,Yes,Yes,No,No,Yes,1519000.0,1500000.0,Yes,Yes,0
+No,No,Not Sure,No,Yes,Yes,Not Sure,Yes,2569000.0,800000.0,No,Yes,1
+No,No,Not Sure,No,Yes,Yes,No,Yes,1249000.0,400000.0,No,No,1
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,958000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Not Sure,Yes,993000.0,900000.0,Yes,Yes,0
+Yes,Yes,Yes,Yes,Yes,No,Yes,No,873000.0,900000.0,Yes,Yes,0

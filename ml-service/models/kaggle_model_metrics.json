@@ -1,0 +1,111 @@
+{
+  "dataset_name": "kaggle_internship_dataset.csv",
+  "dataset_samples": 1000,
+  "legitimate_samples": 907,
+  "fraudulent_samples": 93,
+  "class_imbalance_ratio": "9.30% fraudulent",
+  "test_size": 0.2,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "roc_auc": 1.0,
+  "pr_auc": 1.0,
+  "confusion_matrix": {
+    "true_negatives": 181,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_positives": 19
+  },
+  "cv_f1_mean": 1.0,
+  "cv_f1_std": 0.0,
+  "top_features": [
+    {
+      "feature": "num__has_official_email",
+      "importance": 0.2234
+    },
+    {
+      "feature": "pkg_tfidf__free",
+      "importance": 0.0763
+    },
+    {
+      "feature": "exp_terms_tfidf__completion",
+      "importance": 0.0667
+    },
+    {
+      "feature": "cat__company_name_Elite Virtual Services",
+      "importance": 0.0513
+    },
+    {
+      "feature": "num__contract_withholding_clause",
+      "importance": 0.0325
+    },
+    {
+      "feature": "exp_terms_tfidf__day",
+      "importance": 0.0285
+    },
+    {
+      "feature": "cat__title_Online Data Entry Intern",
+      "importance": 0.0212
+    },
+    {
+      "feature": "cat__company_name_Global Fast Growth Ltd",
+      "importance": 0.0208
+    },
+    {
+      "feature": "exp_terms_tfidf__actual",
+      "importance": 0.0175
+    },
+    {
+      "feature": "exp_terms_tfidf__employment",
+      "importance": 0.0164
+    },
+    {
+      "feature": "pkg_tfidf__entry",
+      "importance": 0.0162
+    },
+    {
+      "feature": "exp_terms_tfidf__guaranteed",
+      "importance": 0.0156
+    },
+    {
+      "feature": "pkg_tfidf__prior",
+      "importance": 0.0153
+    },
+    {
+      "feature": "exp_terms_tfidf__milestones",
+      "importance": 0.0138
+    },
+    {
+      "feature": "pkg_tfidf__000",
+      "importance": 0.0129
+    }
+  ],
+  "classification_report": {
+    "Legitimate (0)": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 181.0
+    },
+    "Fraudulent (1)": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 19.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    }
+  }
+}
